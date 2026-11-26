@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# 反编译产物 / 样本二进制 / 第三方工具
+android/apk_out/
+android/jadx_out/
+android/*.apk
+android/*.so
+android/frida-server
+android/shot_*.png
+ghidra-projects/
+macho/
+pe/*.exe
+tools/
+wx-src/
+_trae-backup/
+
+# 编译产物与符号
+*.dSYM/
+*.o
+*.dylib
+*.exe
+
+# 备份
+*.bak
